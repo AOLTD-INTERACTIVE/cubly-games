@@ -46,8 +46,8 @@
       "scene_path": "res://games/checkers/scenes/checkers_gameplay.tscn",
       "download_url": "https://github.com/AOLTD-INTERACTIVE/cubly-games/releases/download/v1.0.0/checkers.pck",
       "category": ["Strategy", "Board", "Multiplayer"],
-      "version": "1.0.1",
-      "download_size_mb": 4.3,
+      "version": "1.0.2",
+      "download_size_mb": 4.4,
       "description": "Checkers is a classic strategy game on an 8×8 grid. Each player starts with 12 pieces, and your goal is to capture them all or block your opponent's moves. Jump over enemy pieces to capture, and reach the far side to crown a king that moves both ways. Forced captures are always on, so one careless move can cost you a piece. Play against a friend or take on the AI at multiple difficulty levels. Easy to learn, but real strategy takes time to master."
     }
   ]
