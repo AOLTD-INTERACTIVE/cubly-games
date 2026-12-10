@@ -17,7 +17,7 @@
       "download_url": "https://github.com/AOLTD-INTERACTIVE/cubly-games/releases/download/v1.0.0/mahjong.pck",
       "category": ["Tile Matching", "Puzzle", "Solitaire", "Board"],
       "version": "1.0.0",
-      "download_size_mb": 1.49,
+      "download_size_mb": 1.4,
       "description": "Mahjong is a tile-matching solitaire game played on a layered board of classic Mahjong tiles. Your goal is to clear the entire layout by pairing up identical tiles and removing them—but you can only match tiles that are free on at least one side and not covered by another tile. Every pair you clear opens up new possibilities, and the board shrinks as you go. Plan ahead, because a wrong match can leave tiles stranded with no legal pairs left. With relaxing visuals and layouts ranging from easy to expert, it's simple to learn but a real test of observation and foresight."
     },
         {
@@ -49,6 +49,16 @@
       "version": "1.0.2",
       "download_size_mb": 4.4,
       "description": "Checkers is a classic strategy game on an 8×8 grid. Each player starts with 12 pieces, and your goal is to capture them all or block your opponent's moves. Jump over enemy pieces to capture, and reach the far side to crown a king that moves both ways. Forced captures are always on, so one careless move can cost you a piece. Play against a friend or take on the AI at multiple difficulty levels. Easy to learn, but real strategy takes time to master."
+    },
+        {
+      "id": "eight_ball",
+      "display_name": "EIGHT BALL",
+      "scene_path": "res://games/eight_ball/scenes/eight_ball_gameplay.scn",
+      "download_url": "https://github.com/AOLTD-INTERACTIVE/cubly-games/releases/download/v1.0.0/eight_ball.pck",
+      "category": ["Sports", "Strategy", "Multiplayer"],
+      "version": "1.0.0",
+      "download_size_mb": 4.3,
+      "description": "Eight Ball is a classic pool game played on a cue-stick table with 15 object balls and a cue ball. Players are assigned a group—solids or stripes—after the break, and your goal is to sink all seven of your group's balls before finally potting the 8-ball to win. Line up your shot, control the power and spin of the cue ball, and call your pockets as you aim for clean, legal shots. Sink the 8-ball too early or scratch the cue ball and you hand your opponent the win. Play against a friend or take on the AI at multiple difficulty levels. Easy to pick up, but real precision and table strategy take time to master."
     },
         {
       "id": "imposter",
