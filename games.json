@@ -42,7 +42,7 @@
     },
         {
       "id": "bit_bite",
-      "display_name": "bit_bite",
+      "display_name": "BIT BITE",
       "scene_path": "res://games/bit_bite/scenes/main.scn",
       "download_url": "https://github.com/AOLTD-INTERACTIVE/cubly-games/releases/download/v1.0.0/bit_bite.pck",
       "category": ["Pixel Graphics", "Cooking"],
