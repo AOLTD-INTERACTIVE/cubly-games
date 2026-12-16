@@ -49,7 +49,7 @@
       "version": "1.0.0",
       "download_size_mb": 3.1,
       "description": "BitBite is a pixel-art time-management cooking game where you run a kitchen across 100 levels and five themes, from a Backyard grill to a Grand Hotel. Tap or drag raw ingredients from crates onto the right stations, cook and chop and pour them, then plate the finished dish and serve it to waiting customers before their patience runs out. Every theme adds its own twist—grill flare-ups, power dips, lunch rushes, a picky food critic—and mechanics like coins, combos, thieves and VIPs carry across all of them. Collect coins, catch thieves with handcuffs, earn up to three stars per level, and spend your takings on shop upgrades. Simple to pick up, but keeping every customer happy gets frantic fast."
-    }
+    },
         {
       "id": "checkers",
       "display_name": "CHECKERS",
