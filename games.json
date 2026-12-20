@@ -61,6 +61,16 @@
       "description": "Checkers is a classic strategy game on an 8×8 grid. Each player starts with 12 pieces, and your goal is to capture them all or block your opponent's moves. Jump over enemy pieces to capture, and reach the far side to crown a king that moves both ways. Forced captures are always on, so one careless move can cost you a piece. Play against a friend or take on the AI at multiple difficulty levels. Easy to learn, but real strategy takes time to master."
     },
         {
+      "id": "chess",
+      "display_name": "CHESS",
+      "scene_path": "res://games/checkers/scenes/chess_gameplay.tscn",
+      "download_url": "https://github.com/AOLTD-INTERACTIVE/cubly-games/releases/download/v1.0.0/chess.pck",
+      "category": ["Strategy", "Board", "Multiplayer"],
+      "version": "1.0.0",
+      "download_size_mb": 4.2,
+      "description": "Chess is a classic strategy game played on an 8×8 checkered board with 16 pieces per side. Your goal is to checkmate your opponent's king by putting it in an inescapable position while protecting your own. Move knights in L-shapes, bishops on diagonals, rooks in straight lines, and pawns forward—promoting a pawn to a queen if it reaches the far side. Plan several moves ahead, control the center, and watch out for forks, pins, and traps. Play against a friend or take on the AI at multiple difficulty levels. Easy to learn the basics, but mastering the game takes real strategy.""
+    },
+        {
       "id": "eight_ball",
       "display_name": "EIGHT BALL",
       "scene_path": "res://games/eight_ball/scenes/eight_ball_gameplay.scn",
