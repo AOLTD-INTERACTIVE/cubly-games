@@ -63,7 +63,7 @@
         {
       "id": "chess",
       "display_name": "CHESS",
-      "scene_path": "res://games/checkers/scenes/chess_gameplay.tscn",
+      "scene_path": "res://games/chess/scenes/chess_gameplay.tscn",
       "download_url": "https://github.com/AOLTD-INTERACTIVE/cubly-games/releases/download/v1.0.0/chess.pck",
       "category": ["Strategy", "Board", "Multiplayer"],
       "version": "1.0.0",
